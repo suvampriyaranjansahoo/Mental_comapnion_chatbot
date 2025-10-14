@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: mental-companion-backend
+    env: python
+    plan: free
+    startCommand: gunicorn flask_app:app
